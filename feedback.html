@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback Serve</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Feedback</h2>
+<form id="Feedbackform" action="/submit" method="post">
+    <div class="form-group">
+<label for="name">Your Name</label>
+<input type="text" id="name" name="name" required>
+</div>
+<div class="form-group">
+<label for="email">Your Email</label>
+<input type="text" id="email" name="email" required>
+</div>
+<div class="form-group">
+<label for="message">Your Feedback</label>
+<textarea name="message" id="message" rows="5" cols="30" required></textarea>
+</div>
+<button type="submit">Submit</button>
+</form>
+  </div>
+</body>
+</html>
