@@ -33,3 +33,15 @@ Name: Chinky
 Email: shecodes2321@gmail.com
 Message: Node js isn't just Backend magic. It's the Heart of connecting Frontend with real data.
 -------------------------
+
+Time: 10/9/2025, 5:40:35 PM
+Name: simon
+Email: simon@gmail.com
+Message:  hey i'm simon here
+-------------------------
+
+Time: 10/9/2025, 10:08:56 PM
+Name: simon
+Email: simon@gmail.com
+Message: nice
+-------------------------
